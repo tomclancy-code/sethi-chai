@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light cream / ivory theme */
+    --background: 0.97 0.012 78;
+    --foreground: 0.18 0.04 42;
+    --card: 0.99 0.006 78;
+    --card-foreground: 0.18 0.04 42;
+    --popover: 0.99 0.006 78;
+    --popover-foreground: 0.18 0.04 42;
+    --primary: 0.54 0.13 72;
+    --primary-foreground: 0.98 0.006 78;
+    --secondary: 0.92 0.02 74;
+    --secondary-foreground: 0.18 0.04 42;
+    --muted: 0.93 0.015 76;
+    --muted-foreground: 0.45 0.05 60;
+    --accent: 0.54 0.13 72;
+    --accent-foreground: 0.98 0.006 78;
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.006 78;
+    --border: 0.84 0.022 74;
+    --input: 0.92 0.02 74;
+    --ring: 0.54 0.13 72;
+    --radius: 0rem;
+    --chart-1: 0.54 0.13 72;
+    --chart-2: 0.6 0.1 70;
+    --chart-3: 0.5 0.08 60;
+    --chart-4: 0.4 0.07 50;
+    --chart-5: 0.3 0.06 40;
+    --sidebar: 0.95 0.015 76;
+    --sidebar-foreground: 0.18 0.04 42;
+    --sidebar-primary: 0.54 0.13 72;
+    --sidebar-primary-foreground: 0.98 0.006 78;
+    --sidebar-accent: 0.92 0.02 74;
+    --sidebar-accent-foreground: 0.18 0.04 42;
+    --sidebar-border: 0.84 0.022 74;
+    --sidebar-ring: 0.54 0.13 72;
+    --tea-gold: oklch(0.54 0.13 72);
+    --tea-gold-bright: oklch(0.62 0.15 75);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Source Sans 3", sans-serif;
+  }
+}
+
+@layer utilities {
+  .section-dark {
+    background: oklch(0.93 0.018 74);
+  }
+  .section-warm {
+    background: oklch(0.96 0.012 78);
+  }
+  .tea-gold {
+    color: oklch(0.54 0.13 72);
+  }
+  .shadow-tea {
+    box-shadow: 0 4px 24px oklch(0.54 0.13 72 / 0.15);
+  }
+  .shadow-tea-lg {
+    box-shadow: 0 8px 40px oklch(0.54 0.13 72 / 0.22);
+  }
+  .tea-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.96 0.012 78) 0%,
+      oklch(0.92 0.02 74) 100%
+    );
+  }
+  .font-display {
+    font-family: "Playfair Display", serif;
+  }
+  .font-body {
+    font-family: "Source Sans 3", sans-serif;
+  }
+}
